@@ -86,9 +86,11 @@
                     "Content-Type":"Application/json"
                 }
             })
-                const data = await response.json();
+            const data = await response.json();
+            if (data){
                 paragraph.innerText = data[0].quote;
                 label.innerText = data[0].author
+            }
             } catch(err){
                 console.log(err)
             }
